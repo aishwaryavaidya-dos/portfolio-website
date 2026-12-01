@@ -178,14 +178,6 @@ const projectCategories = [
               paragraphs: ["Supports regional languages such as Marathi, Bengali and Kannada, so local communities can report hazards in their own language."]
             },
             {
-              heading: "Example input (Marathi)",
-              image: { src: "/ocean-marathi-input.jpeg", alt: "Marathi hazard report submitted to the API", caption: "A hazard report written in Marathi." }
-            },
-            {
-              heading: "Example output",
-              image: { src: "/ocean-marathi-output.jpeg", alt: "Analysis result for the Marathi report", caption: "The API's analysis of the same report." }
-            },
-            {
               heading: "FastAPI backend",
               bullets: [
                 "A scalable REST API with an /analyze endpoint for integration and a /test endpoint for quick validation.",
