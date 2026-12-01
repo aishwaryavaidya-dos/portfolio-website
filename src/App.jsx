@@ -71,7 +71,34 @@ const projectCategories = [
         subtitle: "Benchmarking Framework & API",
         description: "Benchmarked 7 models and 5 architectures, then deployed the best pipeline as a FastAPI service.",
         tags: ["LLMs", "FastAPI", "Function Calling"],
-        article: articleTemplate
+        demo: "https://lnkd.in/p/dVZJqHsz",
+        demoLabel: "View LinkedIn post",
+        article: {
+          intro: "Benchmarking how well language models turn natural-language requests into structured function calls.",
+          sections: [
+            {
+              heading: "Overview",
+              paragraphs: ["Worked on natural-language to function-calling at CDTIS, IIT Bombay, comparing open-source language models and function-calling architectures to find the most reliable pipeline for turning plain requests into structured tool calls."]
+            },
+            {
+              heading: "What I did",
+              bullets: [
+                "Benchmarked 7 open-source language models and 5 function-calling architectures.",
+                "Identified the top-performing pipeline from the benchmark.",
+                "Developed a FastAPI-based inference service for natural-language to function-calling.",
+                "Co-authored research on bridging natural language and schema-guided function calling."
+              ]
+            },
+            {
+              heading: "Research publication",
+              paragraphs: ["SETU: Bridging Natural Language and Schema-Guided Function Calling, accepted at the 8th International Conference on Communication and Intelligent Systems."]
+            },
+            {
+              heading: "Tech Stack",
+              bullets: ["Python", "FastAPI", "Open-source language models", "Function calling and schema-guided tool invocation"]
+            }
+          ]
+        }
       },
       {
         slug: "edinburgh-airbnb-chatbot",
@@ -109,11 +136,82 @@ const projectCategories = [
       {
         slug: "ocean-hazard-reporting",
         title: "NLP-Based Ocean Hazard Reporting",
-        subtitle: "Social Media Analytics",
+        subtitle: "Smart India Hackathon · Team Lead",
         description: "Classifies ocean hazard reports by type, urgency and relevance using multilingual NLP.",
         tags: ["NLP", "Transformers", "FastAPI"],
         github: "https://github.com/aishwaryavaidya05/ocean-hazard-detection-using-nlp-sih",
-        article: articleTemplate
+        article: {
+          intro: "SeaSafe: an NLP pipeline that reads hazard reports and social media posts, even in regional languages, and flags what is urgent.",
+          sections: [
+            {
+              heading: "Overview",
+              paragraphs: [
+                "Built for the Smart India Hackathon, where I led the team and designed and implemented the Natural Language Processing (NLP) pipeline.",
+                "The system analyzes disaster-related text, such as social media posts and reports, to detect hazards, assess urgency and extract insights in real time, helping authorities make faster, better-informed decisions."
+              ]
+            },
+            {
+              heading: "The problem",
+              paragraphs: ["Citizens, coastal communities, volunteers and disaster authorities need one platform to report real-time observations during hazardous ocean events, while also monitoring public discussion on social media."]
+            },
+            {
+              heading: "What the system does",
+              bullets: [
+                "Multi-level analysis: relevance detection, urgency classification and hazard identification.",
+                "Real-time hazard detection for floods, earthquakes, cyclones, fires and more.",
+                "Urgency prioritization into emergency, high priority or informational.",
+                "Relevance filtering to remove noise and focus on meaningful reports.",
+                "Sentiment analysis and Named Entity Recognition for deeper context."
+              ]
+            },
+            {
+              heading: "Pipeline and models",
+              paragraphs: ["Each input flows through multilingual input handling, tokenization, keyword extraction, hazard classification, sentiment analysis and named entity recognition."],
+              bullets: [
+                "Hazard classification: zero-shot classification with mDeBERTa-v3, so new disaster types work without retraining.",
+                "Sentiment analysis: a multilingual BERT model to gauge emotional intensity and distress signals.",
+                "Keyword extraction with KeyBERT and entity recognition with spaCy."
+              ]
+            },
+            {
+              heading: "Multilingual by design",
+              paragraphs: ["Supports regional languages such as Marathi, Bengali and Kannada, so local communities can report hazards in their own language."]
+            },
+            {
+              heading: "Example input (Marathi)",
+              image: { src: "/ocean-marathi-input.jpeg", alt: "Marathi hazard report submitted to the API", caption: "A hazard report written in Marathi." }
+            },
+            {
+              heading: "Example output",
+              image: { src: "/ocean-marathi-output.jpeg", alt: "Analysis result for the Marathi report", caption: "The API's analysis of the same report." }
+            },
+            {
+              heading: "FastAPI backend",
+              bullets: [
+                "A scalable REST API with an /analyze endpoint for integration and a /test endpoint for quick validation.",
+                "Input validation and error handling for reliability.",
+                "Swagger UI for interactive API testing and documentation."
+              ]
+            },
+            {
+              heading: "My role",
+              bullets: [
+                "Team Leader for the Smart India Hackathon project.",
+                "Designed and implemented the complete NLP pipeline.",
+                "Integrated the transformer-based models."
+              ]
+            },
+            {
+              heading: "Tech Stack",
+              bullets: [
+                "Python, FastAPI, Uvicorn",
+                "Transformers, spaCy, KeyBERT",
+                "Models: mDeBERTa-v3 and multilingual BERT",
+                "Git and GitHub"
+              ]
+            }
+          ]
+        }
       },
       {
         slug: "guardianpixel",
@@ -265,7 +363,49 @@ const projectCategories = [
         description: "Finds the best upload windows and trends across 10 countries' trending videos.",
         tags: ["Matplotlib", "Seaborn", "Power BI"],
         github: "https://github.com/aishwaryavaidya05/YouTube-Content-Strategy-Analysis-",
-        article: articleTemplate
+        article: {
+          intro: "A data-driven look at what makes YouTube videos trend: when to post, what to post and who gets the engagement.",
+          sections: [
+            {
+              heading: "Overview",
+              paragraphs: ["Analyzed trending YouTube data to find patterns in views, engagement, content categories and publishing strategy, with practical recommendations for creators and advertisers."]
+            },
+            {
+              heading: "Objectives",
+              bullets: [
+                "Identify the key drivers of views and engagement.",
+                "Determine the best posting time and upload day.",
+                "Analyze high-performing content categories.",
+                "Give data-driven recommendations for creators and advertisers."
+              ]
+            },
+            {
+              heading: "Dataset and cleaning",
+              paragraphs: ["A Kaggle dataset of trending videos with views, likes, comments, engagement rate, publish hour and day, category and country."],
+              bullets: [
+                "Handled missing and inconsistent values.",
+                "Converted video durations (for example PT5M30S) into seconds.",
+                "Removed duplicates and irrelevant columns.",
+                "Processed datetime features for time-based analysis."
+              ]
+            },
+            {
+              heading: "Key insights",
+              bullets: [
+                "Best time: peak performance at 9 to 10 AM, with a second peak at 6 to 8 PM. Midday and late night perform worst.",
+                "Best day: Friday generates the most views, weekdays beat weekends, and Saturday performs worst.",
+                "Content: How-to, Tech and Education show the highest engagement rates, while Entertainment has high reach but lower engagement quality.",
+                "Categories: Music dominates total views, with Entertainment second.",
+                "Correlation: likes and comments are strongly linked (0.82), and views track likes closely (0.79).",
+                "Creators: engagement is concentrated among top creators, but Education creators punch above their size."
+              ]
+            },
+            {
+              heading: "Tech Stack",
+              bullets: ["Python", "Pandas", "Matplotlib and Seaborn", "Power BI", "Jupyter Notebook and Google Colab"]
+            }
+          ]
+        }
       },
       {
         slug: "amazon-sales-dashboard",
@@ -345,7 +485,48 @@ const projectCategories = [
         tags: ["JavaScript", "Tailwind CSS", "TMDB API"],
         github: "https://github.com/aishwaryavaidya05/CineVault",
         demo: "https://aishwaryavaidya05.github.io/CineVault/",
-        article: articleTemplate
+        article: {
+          intro: "A single place to discover movies and TV, rate them, write reviews and keep personal watchlists.",
+          sections: [
+            {
+              heading: "Overview",
+              paragraphs: ["CineVault is a frontend movie and TV discovery platform that pulls real-time data from the TMDB API. I built it during the six-week AICTE–IBM virtual frontend internship."]
+            },
+            {
+              heading: "The problem",
+              paragraphs: ["People jump between several platforms to find movies, track what to watch and save their reviews. CineVault brings discovery and personal records into one place."]
+            },
+            {
+              heading: "Features",
+              bullets: [
+                "Search movies and TV shows with the TMDB API.",
+                "Browse trending and popular content.",
+                "Rate titles and write and manage reviews.",
+                "Build a personal watchlist.",
+                "Organize saved titles into custom vaults.",
+                "Data persists in the browser, so it is still there after a refresh.",
+                "Responsive, modern interface built with Tailwind CSS."
+              ]
+            },
+            {
+              heading: "How it works",
+              bullets: [
+                "Users search for a movie or show.",
+                "The app fetches details from the TMDB API.",
+                "Users rate, review, add to the watchlist or file titles into vaults.",
+                "Everything is saved to local storage."
+              ]
+            },
+            {
+              heading: "Tech Stack",
+              bullets: ["HTML, CSS and JavaScript", "Tailwind CSS", "TMDB API", "Browser Local Storage", "Deployed on GitHub Pages"]
+            },
+            {
+              heading: "Next steps",
+              bullets: ["User authentication", "Backend database", "Recommendation system", "Social sharing", "Sentiment analysis on reviews"]
+            }
+          ]
+        }
       }
     ]
   }
@@ -563,16 +744,19 @@ function Hero() {
       </div>
       <div className="hero-visual">
         <div className="portrait-frame">
-          {/* Photo lives at public/me1.webp. */}
+          {/* Photo lives at public/me1.png. */}
           <img
             src="/me1.webp"
+            width="960"
+            height="540"
+            decoding="async"
             alt="Aishwarya profile"
             onError={(e) => { e.currentTarget.style.display = "none"; }}
           />
           <div className="portrait-placeholder">
             <span className="placeholder-initial">A</span>
             <span>Add your photo</span>
-            <small>public/me1.webp</small>
+            <small>public/me1.png</small>
           </div>
         </div>
       </div>
@@ -713,7 +897,7 @@ function Projects() {
             <div className="project-card-top"><span className="project-number">{String(index + 1).padStart(2, "0")}</span>
               <div className="project-links">
                 {project.github && <a className="round-link" href={project.github} target="_blank" rel="noreferrer" aria-label={`GitHub repository: ${project.title}`}><Github /></a>}
-                {project.demo && <a className="round-link" href={project.demo} target="_blank" rel="noreferrer" aria-label={`Live demo: ${project.title}`}><ArrowUpRight /></a>}
+                {project.demo && <a className="round-link" href={project.demo} target="_blank" rel="noreferrer" aria-label={`${project.demoLabel || "Live demo"}: ${project.title}`} title={project.demoLabel || "Live demo"}><ArrowUpRight /></a>}
               </div>
             </div>
             <h3>{project.title}</h3><p className="project-subtitle">{project.subtitle}</p><p className="project-description">{project.description}</p>
@@ -865,7 +1049,7 @@ function ArticlePage({ slug }) {
           <div className="article-links">
             {project.demo && (
               <a className="button button-primary article-cta" href={project.demo} target="_blank" rel="noreferrer">
-                Live demo <ArrowUpRight size={16} />
+                {project.demoLabel || "Live demo"} <ArrowUpRight size={16} />
               </a>
             )}
             {project.github && (
