@@ -68,7 +68,7 @@ const projectCategories = [
       {
         slug: "function-calling-benchmark",
         title: "Natural Language to Function Calling",
-        subtitle: "Benchmarking Framework & API",
+        subtitle: "CDTIS, IIT Bombay · Benchmarking Framework & API",
         description: "Benchmarked 7 models and 5 architectures, then deployed the best pipeline as a FastAPI service.",
         tags: ["LLMs", "FastAPI", "Function Calling"],
         demo: "https://lnkd.in/p/dVZJqHsz",
@@ -106,6 +106,7 @@ const projectCategories = [
         subtitle: "RAG + Data Analysis",
         description: "Answers questions over 25k reviews and 6.3k listings, routing each to hybrid search or text-to-pandas.",
         tags: ["RAG", "Hybrid Search", "Streamlit"],
+        github: "https://github.com/aishwaryavaidya05/airbnb-explorer-rag-and-data-analysis-using-hybrid-retrieval",
         demo: "https://airbnb-explorer-rag-and-data-analysis.streamlit.app/",
         article: {
           intro: "A chatbot that answers questions about Edinburgh Airbnb listings by routing each one to hybrid retrieval or text-to-pandas.",
@@ -604,7 +605,7 @@ function Header() {
           <a key={label} className={current === href ? "active" : ""} href={href} onClick={() => setOpen(false)}>{label}</a>
         ))}
       </nav>
-      <a className="button button-primary resume-button" href="/resume.pdf" target="_blank" rel="noreferrer">
+      <a className="button button-primary resume-button" href="https://drive.google.com/file/d/10JEcMQ85LmCcXBHUE35nbMxnCrIAs6EU/view?usp=sharing" target="_blank" rel="noreferrer">
         Resume <ArrowUpRight size={16} />
       </a>
     </header>
@@ -736,9 +737,9 @@ function Hero() {
       </div>
       <div className="hero-visual">
         <div className="portrait-frame">
-          {/* Photo lives at public/me1.png. */}
+          {/* Photo lives at public/profile1.webp. */}
           <img
-            src="/me1.webp"
+            src="/profile1.webp"
             width="960"
             height="540"
             decoding="async"
@@ -748,7 +749,7 @@ function Hero() {
           <div className="portrait-placeholder">
             <span className="placeholder-initial">A</span>
             <span>Add your photo</span>
-            <small>public/me1.png</small>
+            <small>public/profile1.webp</small>
           </div>
         </div>
       </div>
@@ -934,6 +935,7 @@ function Contact() {
 function GlassesCursor() {
   const ref = useRef(null);
   useEffect(() => {
+    return;
     if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
     document.body.classList.add("has-glasses-cursor");
     const el = ref.current;
